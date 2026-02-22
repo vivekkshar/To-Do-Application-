@@ -1,0 +1,90 @@
+/* Wrapper */
+.signup-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+  font-family: 'Poppins', sans-serif;
+  animation: bgFade  ease-in-out;
+}
+
+/* Background animation */
+@keyframes bgFade {
+  0% { opacity: 0; transform: scale(1.05); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+/* Sign-up card */
+.signup-box {
+  background: #ffffffcc;
+  padding: 40px 50px;
+  border-radius: 14px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  width: 350px;
+  animation: floatIn 0.8s ease-out;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Entrance animation */
+@keyframes floatIn {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Hover lift effect */
+.signup-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+}
+
+/* Title */
+.signup-box h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2c3e50;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* Label style */
+.signup-box form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #37474f;
+}
+
+/* Inputs */
+.signup-box form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 25px;
+  border: 1px solid #b0bec5;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: all 0.3s ease;
+  background: #fafafa;
+}
+
+/* Glow & expand on focus */
+.signup-box form input:focus {
+  border-color: #42a5f5;
+  background: white;
+  box-shadow: 0 0 8px rgba(66, 165, 245, 0.6);
+  transform: scale(1.02);
+  outline: none;
+}
+
+/* Button */
+.signup-box button {
+  width: 100%;
+  padding: 13px;
+  background: linear-gradient(135deg, #42a5f5, #7e57c2);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}

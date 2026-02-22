@@ -1,0 +1,127 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f5f5;
+  color: #222;
+}
+
+/* Header */
+header {
+  background-color: #111;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* Main content */
+main {
+  padding: 2rem;
+  background-color: white;
+  max-width: 900px;
+  margin: 2rem auto;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+}
+
+main h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  color: #333;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+th {
+  background-color: #f0f0f0;
+  font-weight: 600;
+}
+
+table tbody tr td button {
+    
+    padding: 6px 12px;
+    border: bold; 
+    border-radius: 6px;
+    background-color: #ff0019ff; 
+    color: white; /* White text for high contrast */
+    cursor: pointer;
+    font-size: 20pxpx;
+    font-weight: 20px;
+    transition: background-color 0.2s; /* Smooth hover transition */
+}
+
+/* Hover effect */
+table tbody tr td button:hover {
+    background-color: #d8091eff; /* Darker red on hover */
+}
+
+/* Active/Click effect */
+table tbody tr td button:active {
+    background-color: #bd2130;
+    transform: translateY(1px); /* Slight press effect */
+}
+#updted {
+  margin-left: 10px;
+  padding: 6px 12px;
+    border: bold; 
+    border-radius: 6px;
+    background-color: #1aff00ff; 
+    color: black; /* White text for high contrast */
+    cursor: pointer;
+    font-size: 20pxpx;
+    font-weight: 20px;
+    transition: background-color 0.2s
+    
+}
+#updted:hover {
+    background-color: #d2d900ff; }
+
+#deletebtn {
+  
+    padding: 6px 12px;
+    border: bold; 
+    border-radius: 6px;
+    background-color: #ff0019ff; 
+    color: white; /* White text for high contrast */
+    cursor: pointer;
+    font-size: 20pxpx;
+    font-weight: 20px;
+    transition: background-color 0.2s; /* Smooth hover transition */;
+}
+
+#deletebtn:hover {
+    color: black;
+}
+
+#deletebtn:active {
+    color: #bd2130;
+}
